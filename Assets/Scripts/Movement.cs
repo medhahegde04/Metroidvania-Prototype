@@ -20,6 +20,9 @@ public class Movement : MonoBehaviour
     public GameObject landingDustPrefab;
     private bool wasGrounded;
 
+    public bool canDoubleJump = false;
+    private bool hasDoubleJumped = false;
+
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -35,16 +38,35 @@ public class Movement : MonoBehaviour
 
     public void OnJump(InputValue value)
     {
-        if (value.isPressed && IsGrounded())
+        if (!value.isPressed)
+            return;
+
+        if (IsGrounded())
         {
             rb.linearVelocity = new Vector2(
                 rb.linearVelocity.x,
                 jumpForce
             );
 
-            GameObject dust = Instantiate(jumpDustPrefab, groundCheck.position + Vector3.up * 0.3f, Quaternion.identity);
-            Destroy(dust, 0.7f);
+            hasDoubleJumped = false;
+            SpawnJumpDust();
         }
+
+        else if (canDoubleJump && !hasDoubleJumped)
+        {
+            rb.linearVelocity = new Vector2(
+                rb.linearVelocity.x,
+                jumpForce
+            );
+
+            hasDoubleJumped = true;
+        }
+    }
+
+    void SpawnJumpDust()
+    {
+        GameObject dust = Instantiate(jumpDustPrefab, groundCheck.position + Vector3.up * 0.3f, Quaternion.identity);
+        Destroy(dust, 0.7f);
     }
 
     void Update()
@@ -53,6 +75,7 @@ public class Movement : MonoBehaviour
 
         if (grounded && !wasGrounded)
         {
+            hasDoubleJumped = false;
             GameObject dust = Instantiate(landingDustPrefab, groundCheck.position + Vector3.up * 0.3f, Quaternion.identity);
             Destroy(dust, 0.7f);
         }
