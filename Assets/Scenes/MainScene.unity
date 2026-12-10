@@ -495,25 +495,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FollowPlayer
   player: {fileID: 1444378213}
---- !u!1 &531934380 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 234645460439853198, guid: a6a421268044a2b4eb0f18db74d6be28, type: 3}
-  m_PrefabInstance: {fileID: 6092569023606904042}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &531934383
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 531934380}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ca6d5f296cbac9446bf368988fe889f9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CloudMovement
-  speed: 0.6
-  destroyX: -30
 --- !u!1 &541670771
 GameObject:
   m_ObjectHideFlags: 0
@@ -546,6 +527,56 @@ Transform:
   - {fileID: 327413747}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &617387578
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 617387579}
+  - component: {fileID: 617387580}
+  m_Layer: 0
+  m_Name: SmallCloudSpawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &617387579
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 617387578}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 30.3, y: -10.85, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &617387580
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 617387578}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76d4535b368e5f24784e2d476170c45d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SmallCloudSpawner
+  cloudPrefabs:
+  - {fileID: 5586326508678176549, guid: 9c96cf03b1300374ba220630436052dd, type: 3}
+  - {fileID: 3623843103501866185, guid: 8f4d8004f71026b429f94addaed68ad1, type: 3}
+  - {fileID: 234645460439853198, guid: a6a421268044a2b4eb0f18db74d6be28, type: 3}
+  spawnInterval: 10
+  verticalRange: 3
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -707,25 +738,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1444378215}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &942463100 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5586326508678176549, guid: 9c96cf03b1300374ba220630436052dd, type: 3}
-  m_PrefabInstance: {fileID: 1081595208415501249}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &942463103
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 942463100}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ca6d5f296cbac9446bf368988fe889f9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CloudMovement
-  speed: 0.2
-  destroyX: -30
 --- !u!1 &1079883265
 GameObject:
   m_ObjectHideFlags: 0
@@ -22939,25 +22951,6 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
---- !u!1 &1136311993 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3623843103501866185, guid: 8f4d8004f71026b429f94addaed68ad1, type: 3}
-  m_PrefabInstance: {fileID: 2543222249568925972}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1136311996
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1136311993}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ca6d5f296cbac9446bf368988fe889f9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CloudMovement
-  speed: 0.4
-  destroyX: -30
 --- !u!1 &1444378213
 GameObject:
   m_ObjectHideFlags: 0
@@ -51098,10 +51091,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 5586326508678176549, guid: 9c96cf03b1300374ba220630436052dd, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 942463103}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9c96cf03b1300374ba220630436052dd, type: 3}
 --- !u!1001 &2543222249568925972
 PrefabInstance:
@@ -51158,10 +51148,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3623843103501866185, guid: 8f4d8004f71026b429f94addaed68ad1, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1136311996}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8f4d8004f71026b429f94addaed68ad1, type: 3}
 --- !u!1001 &4385907831068287166
 PrefabInstance:
@@ -51275,10 +51262,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 234645460439853198, guid: a6a421268044a2b4eb0f18db74d6be28, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 531934383}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a6a421268044a2b4eb0f18db74d6be28, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
@@ -51292,6 +51276,7 @@ SceneRoots:
   - {fileID: 1079883267}
   - {fileID: 541670772}
   - {fileID: 170300352}
+  - {fileID: 617387579}
   - {fileID: 1081595208415501249}
   - {fileID: 2543222249568925972}
   - {fileID: 6092569023606904042}
