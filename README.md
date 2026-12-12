@@ -24,6 +24,10 @@ A 2D pirate-themed platformer built in Unity, featuring player movement, jumping
 
 - Art and Sprites: [Treasure Hunters](https://pixelfrog-assets.itch.io/treasure-hunters) by [Pixel Frog](https://pixelfrog-assets.itch.io/).
 
+## Game Snippets
+<img width="733" height="400" alt="image" src="https://github.com/user-attachments/assets/8dad7054-bd24-4bd2-9930-85f8d2e69bdb" />
+<img width="736" height="372" alt="20261212-1740-20 7593198" src="https://github.com/user-attachments/assets/dbc5c4a4-4c88-48c7-b7e2-13ea6e6b8b9f" />
+
 ## Future Updates
 
 - [ ] Additional keys and chests with unlockable skills.
