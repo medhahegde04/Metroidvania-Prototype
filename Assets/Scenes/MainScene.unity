@@ -712,7 +712,7 @@ GameObject:
   - component: {fileID: 617387579}
   - component: {fileID: 617387580}
   m_Layer: 0
-  m_Name: SmallCloudSpawner
+  m_Name: SmallCloudSpawner1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -727,7 +727,7 @@ Transform:
   m_GameObject: {fileID: 617387578}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 56.2, y: -10.85, z: 0}
+  m_LocalPosition: {x: 54.91, y: -9.74, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -11527,8 +11527,8 @@ Tilemap:
   - first: {x: 69, y: -11, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 18
-      m_TileSpriteIndex: 18
+      m_TileIndex: 104
+      m_TileSpriteIndex: 104
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -22622,7 +22622,7 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: acd8d518c3b9f0047ae2792e9ee1ff55, type: 2}
   - m_RefCount: 68
     m_Data: {fileID: 11400000, guid: 83c134e9588559046a1fa9f2d7b1b273, type: 2}
-  - m_RefCount: 64
+  - m_RefCount: 63
     m_Data: {fileID: 11400000, guid: ef3158c37e24bc84884e9540a866df01, type: 2}
   - m_RefCount: 58
     m_Data: {fileID: 11400000, guid: 5a5ce7b2b3626e441b46c17f99d0786c, type: 2}
@@ -22794,7 +22794,7 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: b8c4b1ac51f4ad849861da3490132ef7, type: 2}
   - m_RefCount: 3
     m_Data: {fileID: 11400000, guid: c67f69723bc7fe34cb242426d631b93a, type: 2}
-  - m_RefCount: 10
+  - m_RefCount: 11
     m_Data: {fileID: 11400000, guid: 940b96622f302f14d91a833d9a721881, type: 2}
   - m_RefCount: 11
     m_Data: {fileID: 11400000, guid: 217912c55aeb303439a7aeac45edefb6, type: 2}
@@ -22869,7 +22869,7 @@ Tilemap:
     m_Data: {fileID: 131989578, guid: 47a1354bb94e0ea4cae1d7bef073bf76, type: 3}
   - m_RefCount: 68
     m_Data: {fileID: 361903671, guid: 47a1354bb94e0ea4cae1d7bef073bf76, type: 3}
-  - m_RefCount: 64
+  - m_RefCount: 63
     m_Data: {fileID: 1770313899, guid: 47a1354bb94e0ea4cae1d7bef073bf76, type: 3}
   - m_RefCount: 58
     m_Data: {fileID: 1396956113, guid: 47a1354bb94e0ea4cae1d7bef073bf76, type: 3}
@@ -23041,7 +23041,7 @@ Tilemap:
     m_Data: {fileID: 2143575027, guid: 47a1354bb94e0ea4cae1d7bef073bf76, type: 3}
   - m_RefCount: 3
     m_Data: {fileID: -2034461346, guid: 47a1354bb94e0ea4cae1d7bef073bf76, type: 3}
-  - m_RefCount: 10
+  - m_RefCount: 11
     m_Data: {fileID: -1677628018, guid: 47a1354bb94e0ea4cae1d7bef073bf76, type: 3}
   - m_RefCount: 11
     m_Data: {fileID: -1824213809, guid: 47a1354bb94e0ea4cae1d7bef073bf76, type: 3}
@@ -23125,6 +23125,56 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!1 &1336044436
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1336044438}
+  - component: {fileID: 1336044437}
+  m_Layer: 0
+  m_Name: SmallCloudSpawner2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1336044437
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1336044436}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76d4535b368e5f24784e2d476170c45d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SmallCloudSpawner
+  cloudPrefabs:
+  - {fileID: 5586326508678176549, guid: 9c96cf03b1300374ba220630436052dd, type: 3}
+  - {fileID: 3623843103501866185, guid: 8f4d8004f71026b429f94addaed68ad1, type: 3}
+  - {fileID: 234645460439853198, guid: a6a421268044a2b4eb0f18db74d6be28, type: 3}
+  spawnInterval: 5
+  verticalRange: 5
+--- !u!4 &1336044438
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1336044436}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 85.49, y: -11.47, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1444378213
 GameObject:
   m_ObjectHideFlags: 0
@@ -51493,6 +51543,7 @@ SceneRoots:
   - {fileID: 541670772}
   - {fileID: 170300352}
   - {fileID: 617387579}
+  - {fileID: 1336044438}
   - {fileID: 1081595208415501249}
   - {fileID: 2543222249568925972}
   - {fileID: 6092569023606904042}
