@@ -1,9 +1,10 @@
-
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class Movement : MonoBehaviour
 {
+    private PlayerInput playerInput;
+
     public float speed = 5f;
     public float jumpForce = 10f;
 
@@ -23,8 +24,13 @@ public class Movement : MonoBehaviour
     public bool canDoubleJump = false;
     private bool hasDoubleJumped = false;
 
+    public bool canSprint = false;
+    public float sprintSpeed = 8f;
+    private bool isSprinting = false;
+
     void Start()
     {
+        playerInput = GetComponent<PlayerInput>();
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
         spriteRenderer = GetComponent<SpriteRenderer>();
@@ -43,10 +49,7 @@ public class Movement : MonoBehaviour
 
         if (IsGrounded())
         {
-            rb.linearVelocity = new Vector2(
-                rb.linearVelocity.x,
-                jumpForce
-            );
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
 
             hasDoubleJumped = false;
             SpawnJumpDust();
@@ -54,10 +57,7 @@ public class Movement : MonoBehaviour
 
         else if (canDoubleJump && !hasDoubleJumped)
         {
-            rb.linearVelocity = new Vector2(
-                rb.linearVelocity.x,
-                jumpForce
-            );
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
 
             hasDoubleJumped = true;
         }
@@ -96,18 +96,20 @@ public class Movement : MonoBehaviour
         {
             spriteRenderer.flipX = false;
         }
+
         else if (moveInput.x < 0)
         {
             spriteRenderer.flipX = true;
         }
+
+        isSprinting = canSprint && playerInput.actions["Sprint"].IsPressed();
     }
 
     void FixedUpdate()
     {
-        rb.linearVelocity = new Vector2(
-            moveInput.x * speed,
-            rb.linearVelocity.y
-        );
+        float currentSpeed = isSprinting ? sprintSpeed : speed;
+
+        rb.linearVelocity = new Vector2(moveInput.x * currentSpeed, rb.linearVelocity.y);
     }
 
     bool IsGrounded()

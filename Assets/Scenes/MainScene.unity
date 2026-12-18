@@ -197,6 +197,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: db2792f7b75810246b6d84706816a1f5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChestInteraction
+  abilityToUnlock: 1
 --- !u!61 &295962770
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -518,6 +519,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: db2792f7b75810246b6d84706816a1f5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChestInteraction
+  abilityToUnlock: 0
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -23363,6 +23365,8 @@ MonoBehaviour:
   jumpDustPrefab: {fileID: 6497225454538684232, guid: 61b8115819800334cade02a7022ddd87, type: 3}
   landingDustPrefab: {fileID: 8058657555737666511, guid: 4773631039bc7c24fb36ae11ad64eba8, type: 3}
   canDoubleJump: 0
+  canSprint: 0
+  sprintSpeed: 8
 --- !u!114 &1444378220
 MonoBehaviour:
   m_ObjectHideFlags: 0
