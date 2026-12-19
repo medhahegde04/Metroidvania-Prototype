@@ -25,7 +25,7 @@ public class Movement : MonoBehaviour
     private bool hasDoubleJumped = false;
 
     public bool canSprint = false;
-    public float sprintSpeed = 8f;
+    public float sprintSpeed = 6f;
     private bool isSprinting = false;
 
     void Start()
