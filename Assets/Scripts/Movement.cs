@@ -28,6 +28,10 @@ public class Movement : MonoBehaviour
     public float sprintSpeed = 6f;
     private bool isSprinting = false;
 
+    public GameObject runDustPrefab;
+    private float runDustTimer = 0f;
+    public float runDustInterval = 0.2f;
+
     void Start()
     {
         playerInput = GetComponent<PlayerInput>();
@@ -67,6 +71,20 @@ public class Movement : MonoBehaviour
     {
         GameObject dust = Instantiate(jumpDustPrefab, groundCheck.position + Vector3.up * 0.3f, Quaternion.identity);
         Destroy(dust, 0.7f);
+    }
+
+    void SpawnRunDust()
+    {
+        if (runDustPrefab == null)
+            return;
+
+        runDustTimer += Time.deltaTime;
+
+        if (runDustTimer >= runDustInterval)
+        {
+            Instantiate(runDustPrefab, transform.position, Quaternion.identity);
+            runDustTimer = 0f;
+        }
     }
 
     void Update()
